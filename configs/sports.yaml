@@ -1,0 +1,29 @@
+data:
+  processed_path: data/processed/sports.pt
+
+model:
+  dim: 64
+  levels: 3
+  recent_window: 5
+  rank: 8
+  wavelet: db4
+  dropout: 0.2
+  route_dropout: 0.1
+  tau_min: 0.2
+  tau_max: 1.0
+  m_min: 1
+  m_max: 3
+  topk_in_train: false
+
+loss:
+  lambda_cons: 0.05
+
+train:
+  seed: 42
+  batch_size: 256
+  epochs: 200
+  patience: 20
+  lr: 0.0003
+  weight_decay: 0.00001
+  num_workers: 0
+  output_dir: outputs/sports
